@@ -8,9 +8,9 @@ documentation](https://fauxpy.readthedocs.io).
 If you have any questions or need further 
 assistance, please feel free to check out 
 the 
-[Discussions](https://github.com/atom-sw/fauxpy/discussions)
+[Discussions](https://github.com/mohrez86/fauxpy/discussions)
 section or open an issue 
 on our 
-[GitHub repository](https://github.com/atom-sw/fauxpy/issues).
+[GitHub repository](https://github.com/mohrez86/fauxpy/issues).
 
 Thank you for using FauxPy!
